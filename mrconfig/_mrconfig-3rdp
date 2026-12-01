@@ -608,8 +608,6 @@ lib = remote_set starter https://github.com/majutsushi/tagbar.git
 lib = remote_set starter https://github.com/marshallward/vim-restructuredtext.git
 skip = true || mr_exclusive !vim_active
 
-# See .mrconfig-lsp: [mattn/start/vim-lsp-settings]
-
 # "🔦 [Vim script] JSX and TSX syntax pretty highlighting for vim."
 # GROUP: #javascript_typescript_plugins
 [MaxMEllon/start/vim-jsx-pretty]
@@ -691,11 +689,6 @@ lib = remote_set starter https://github.com/MunifTanjim/nui.nvim.git
 # GROUP: #javascript_typescript_plugins
 [pangloss/start/vim-javascript]
 lib = remote_set starter https://github.com/pangloss/vim-javascript.git
-
-# See .mrconfig-lsp: [prabirshrestha/start/async.vim]
-# See .mrconfig-lsp: [prabirshrestha/start/asyncomplete.vim]
-# See .mrconfig-lsp: [prabirshrestha/start/asyncomplete-lsp.vim]
-# See .mrconfig-lsp: [prabirshrestha/start/vim-lsp]
 
 # NERD Commenter: *Vim plugin for intensely nerdy commenting powers*
 # CXREF: https://github.com/preservim/nerdcommenter
