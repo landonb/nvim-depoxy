@@ -331,7 +331,7 @@ function! s:PlugBootstrap() abort
   call g:depoxy#plug_3rdp#load()
   " ISOFF/2025-02-12: Not maintaining LSP support in Vim; use Neovim.
   " - In fact, use Neovim for everything, not sure why I'm maintaining
-  "   ~/.vimrc config... but I think it migth finally be time to let go.
+  "   ~/.vimrc config... but I think it might finally be time to let go.
   call g:depoxy#plug_lsp#load()
   " FIXME/2025-02-09 09:02: Use infuse to inject DXC loaders
   " - E.g.,
