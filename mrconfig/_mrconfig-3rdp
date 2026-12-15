@@ -332,7 +332,9 @@ lib =
 # '·:.............................................:·'
 
 [ggandor/start/leap.nvim]
-lib = remote_set starter https://github.com/ggandor/leap.nvim.git
+# PREVY/2026-12-12:
+#  lib = remote_set starter https://github.com/ggandor/leap.nvim.git
+lib = remote_set starter https://codeberg.org/andyg/leap.nvim.git
 
 # NTRST/2025-01-28: Run Neovim in Chrome/Firefox edit controls, wow.
 # - REFER: Browser extensions:
