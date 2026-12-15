@@ -146,7 +146,11 @@ function obj:profile(profile)
     ["vim-go"] = batch_06,
     ["editorconfig-vim"] = batch_02,
     ["flash.nvim"] = sneaky_on,
-    ["leap.nvim"] = sneaky_on,
+    -- ISOFF/2026-12-12: Breaks in Nvim v0.14.0-dev ('require("leap")' fails).
+    -- - But wouldn't 'leap.nvim' conflict with 'flash.nvim' anyway?
+    --   - Note Lazy explicitly disables flash if leap extra used:
+    --     nvim/LazyVim/LazyVim/lua/lazyvim/plugins/extras/editor/leap.lua
+    ["leap.nvim"] = false,
     -- E.g., :Tabularize /=/ | line up text along columns — :h tabular
     ["tabular"] = batch_06,
     -- For "transparent editing of gpg encrypted files"
