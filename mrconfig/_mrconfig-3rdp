@@ -639,6 +639,8 @@ lib = remote_set starter https://github.com/numToStr/Comment.nvim.git
 # GROUP: #vim_file_browsers_dependency
 [nvim-lua/start/plenary.nvim]
 lib = remote_set starter https://github.com/nvim-lua/plenary.nvim.git
+# ISOFF/2026-12-12: plenary.nvim archived, and no longer Telescope dep.
+skip = true
 
 # GROUP: #vim_file_browsers
 [nvim-neo-tree/start/neo-tree.nvim]

@@ -113,7 +113,6 @@ return {
 
     dependencies = {
       { dir = "~/.kit/nvim/nvim-telescope/start/telescope.nvim" },
-      { dir = "~/.kit/nvim/nvim-lua/start/plenary.nvim" },
     },
 
     -- REFER: https://github.com/nvim-telescope/telescope-file-browser.nvim#setup-and-configuration

@@ -10,10 +10,6 @@ return {
     dir = "~/.kit/nvim/nvim-telescope/start/telescope.nvim",
     lazy = not lazy_profile["telescope.nvim"],
 
-    dependencies = {
-      { dir = "~/.kit/nvim/nvim-lua/start/plenary.nvim" },
-    },
-
     -- REFER: See default key maps:
     -- https://github.com/nvim-telescope/telescope.nvim#default-mappings
 

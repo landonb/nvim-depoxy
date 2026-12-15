@@ -286,7 +286,9 @@ function obj:profile(profile)
     -- ~/.kit/nvim/nvim-depoxy/.config/nvim/lua/specs/group--file-browsers.lua
     --
     -- REFER: https://github.com/nvim-lua/plenary.nvim
-    ["plenary.nvim"] = batch_01,
+    -- - ISOFF/2026-12-12: plenary.nvim archived, and no longer Telescope dep.
+    --  ["plenary.nvim"] = batch_01,
+    ["plenary.nvim"] = false,
     -- REFER: https://github.com/nvim-tree/nvim-web-devicons
     -- - SAVVY: Loaded as dependency when necessary.
     ["nvim-web-devicons"] = always_lazy,
@@ -400,7 +402,9 @@ local lazy_profile_a_few_odd_things_2025_01 = {
   ["dubs_after_dark"] = true,
   ["vim-blinky-search"] = true,
 
-  ["plenary.nvim"] = true,
+  -- - ISOFF/2026-12-12: plenary.nvim archived, and no longer Telescope dep.
+  --  ["plenary.nvim"] = true,
+  ["plenary.nvim"] = false,
   ["nvim-web-devicons"] = true,
   ["vim-dirvish"] = true,
 
