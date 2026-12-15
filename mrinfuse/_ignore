@@ -13,3 +13,4 @@ node_modules/
 /nvim-depoxy/.config/nvim/spell/en.utf-8.add
 /nvim-depoxy/.local/share/nvim/site/spell/en.utf-8.add
 
+/neovim/test/functional/fixtures/bigfile_oneline.txt
