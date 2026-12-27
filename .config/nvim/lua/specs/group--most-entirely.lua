@@ -624,6 +624,12 @@ return {
 
     init = function()
       vim.g.dubs_edit_juice_everything = true
+      -- So doesn't change blink.cmp `imap <Tab>` fallback to InsertSmartTab().
+      -- - If this is missing, <Tab> from start of line (from column 0) does
+      --   not <Tab>, but freezes Neovim until <Esc> or <Ctrl-C>.
+      -- - CXREF:
+      --   ~/.kit/nvim/landonb/dubs_edit_juice/plugin/smart-tabs.vim
+      vim.g.ctab_disable_tab_maps = true
     end,
 
     config = function(lazy_cfg, user_opts)
